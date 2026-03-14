@@ -16,10 +16,9 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files - be specific about what's safe to commit
+# env files - only .env.example is safe to commit
 .env*
 !.env.example
-!.env.production
 
 # vercel
 .vercel
@@ -44,3 +43,14 @@ data/gallery.json
 
 # Ignore backup files
 data/gallery.json.bak
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
